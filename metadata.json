@@ -1,0 +1,6 @@
+{
+  "name": "Sippu Suffer",
+  "description": "Real-time cinematic 3D cyberpunk hover car racing sequence featuring procedural instancing, PBR shading, planar wet-road reflections, emissive bloom, volumetric lighting, and ACES color grading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
